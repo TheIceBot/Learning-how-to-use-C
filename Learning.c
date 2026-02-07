@@ -1,30 +1,24 @@
 #include<stdio.h>
-#include<math.h>
-
+#include<string.h>
 int main (){
     
-    int par1, par2, par3, parP, exF, traF, porP, porE, porT, cal;
+    char nom[30], gen[20];
+    int edad;
 
-    printf("Ingresa las calificaciones de rus parciales: ");
-    scanf("%i %i %i",&par1,&par2,&par3);
-    printf("Ingresa tu calificacion de tu examen final y luego de tu trabajo final: ");
-    scanf("%i %i",&exF,&traF);
+    printf("Digite su nombre: ");
+    gets(nom);
+    printf("Digite su sexo[Femenino/Masculino]: ");
+    gets(gen);
+    printf("Ingrese su edad: ");
+    scanf("%i",&edad);
 
-    parP = (par1+par2+par3) / 3;
-
-    porP = parP * 0.55;
-    porE = exF * 0.30;
-    porT = traF * 0.15;
-
-    cal = porP+porE+porT;
-
-    printf("Su calificacion final es: %i", cal);
-
-
-
-
-    
-
+    if (strcmp(gen, "masculino") == 0 && edad >= 18)
+    {
+        printf("Su nombre es: %s", nom);
+    } 
+    else {
+        printf("No cumple con los criterios necesarios");
+    }
 
     return 0;
 }
